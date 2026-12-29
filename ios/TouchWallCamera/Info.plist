@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>TouchWall</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>NSCameraUsageDescription</key><string>Locate the projection and measure finger motion with LiDAR.</string>
+<key>NSMicrophoneUsageDescription</key><string>Detect tap sounds locally when enabled.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Pair with the projector and send touch events.</string>
+<key>NSBonjourServices</key><array><string>_touchwall._tcp</string></array>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationLandscapeRight</string></array>
+<key>UILaunchScreen</key><dict/>
+</dict></plist>
